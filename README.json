@@ -1,31 +1,32 @@
 {
   "items": [
     {
-      "description": "[!IMPORTANT] Every site in this list is 100% free, legal, and safe to practice on. Each entry is tagged with a category emoji and a difficulty badge ( / / ).\nUse the categories legend below or to jump to what you need.",
+      "description": null,
       "items": [
         {
           "node_type": "item",
-          "title": "Commix testbed",
-          "description": "🌐 🟡 A collection of web pages, vulnerable to command injection flaws.",
+          "title": "Damn Vulnerable Web App",
+          "description": "PHP and MySQL web application for testing tools and learning web security in a controlled environment.",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "A collection of web pages, vulnerable to command injection flaws.",
+            "description": "Damn Vulnerable Web Application (DVWA)",
             "homepage": null,
-            "id": 38447681,
+            "id": 9791525,
             "language": "PHP",
-            "license": null,
-            "last_commit": "2026-11-05T07:40:13Z",
-            "open_issues": 0,
-            "owner": "commixproject",
-            "repo": "commix-testbed",
-            "stars": 189,
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-17T09:29:27Z",
+            "open_issues": 5,
+            "owner": "digininja",
+            "repo": "DVWA",
+            "stars": 14114,
             "topics": [
-              "bug-bounty",
-              "commandinjection",
-              "open-source",
-              "pentesting",
-              "testbed",
+              "dvwa",
+              "hacking",
+              "infosec",
+              "php",
+              "security",
+              "sql-injection",
               "training"
             ]
           },
@@ -33,8 +34,29 @@
         },
         {
           "node_type": "item",
+          "title": "SQLI Labs",
+          "description": "Labs for testing error-based, boolean-based and time-based SQL injection.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "SQLI labs to test error based, Blind boolean based, Time based.",
+            "homepage": null,
+            "id": 4380514,
+            "language": "PHP",
+            "license": null,
+            "last_commit": "2023-12-11T17:06:16Z",
+            "open_issues": 33,
+            "owner": "Audi-1",
+            "repo": "sqli-labs",
+            "stars": 5881,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        },
+        {
+          "node_type": "item",
           "title": "Damn Small Vulnerable Web",
-          "description": "🌐 🟡 Damn Small Vulnerable Web (DSVW) is a deliberately vulnerable web application written in under 100 lines of code, created for educational purposes. It supports the majority of (most popular) web application vulnerabilities together with appropriate attacks.",
+          "description": "Deliberately vulnerable web application written in under 100 lines of code for educational purposes.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -54,327 +76,8 @@
         },
         {
           "node_type": "item",
-          "title": "Damn Vulnerable Hybrid Mobile App",
-          "description": "🌐 🟢 Damn Vulnerable Hybrid Mobile App (DVHMA) is a hybrid mobile app (for Android) that intentionally contains vulnerabilities.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Damn Vulnerable Hybrid Mobile App (DVHMA) is an hybrid mobile app (for Android) that intentionally contains vulnerabilities. ",
-            "homepage": null,
-            "id": 35540778,
-            "language": "JavaScript",
-            "license": "Apache-2.0",
-            "last_commit": "2018-08-22T08:55:09Z",
-            "open_issues": 0,
-            "owner": "logicalhacking",
-            "repo": "DVHMA",
-            "stars": 273,
-            "topics": [
-              "android",
-              "cordova",
-              "vulnerability",
-              "vulnerable-application"
-            ]
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Damn Vulnerable Stateful Web App",
-          "description": "🌐 🟡 Short and simple vulnerable PHP web application that naïve scanners found to be perfectly safe.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Short and simple vulnerable PHP web application that naïve scanners found to be perfectly safe",
-            "homepage": null,
-            "id": 47413562,
-            "language": "PHP",
-            "license": null,
-            "last_commit": "2015-12-04T15:54:55Z",
-            "open_issues": 0,
-            "owner": "silentsignal",
-            "repo": "damn-vulnerable-stateful-web-app",
-            "stars": 14,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Damn Vulnerable Thick Client App",
-          "description": "🌐 🟡 DVTA is a Vulnerable Thick Client Application developed in C# .NET with many vulnerabilities.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Damn Vulnerable Thick Client App",
-            "homepage": null,
-            "id": 64048991,
-            "language": "C#",
-            "license": null,
-            "last_commit": "2026-06-21T19:38:57Z",
-            "open_issues": 0,
-            "owner": "secvulture",
-            "repo": "dvta",
-            "stars": 158,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Damn Vulnerable Web App",
-          "description": "🌐 🟢 Damn Vulnerable Web Application (DVWA) is a PHP/MySQL web application that is damn vulnerable. Its main goal is to be an aid for security professionals to test their skills and tools in a legal environment, help web developers better understand the processes of securing web applications and to aid both students & teachers to learn about web application security in a controlled class room environment.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Damn Vulnerable Web Application (DVWA)",
-            "homepage": null,
-            "id": 9791525,
-            "language": "PHP",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-17T09:29:27Z",
-            "open_issues": 5,
-            "owner": "digininja",
-            "repo": "DVWA",
-            "stars": 14106,
-            "topics": [
-              "dvwa",
-              "hacking",
-              "infosec",
-              "php",
-              "security",
-              "sql-injection",
-              "training"
-            ]
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Damn Vulnerable Web Services",
-          "description": "🌐 🟡 Damn Vulnerable Web Services is an insecure web application with multiple vulnerable web service components that can be used to learn real-world web service vulnerabilities.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "Damn Vulnerable Web Services is an insecure web application with multiple vulnerable web service components that can be used to learn real world web service vulnerabilities.  NOTE: This project is out of date, please use https://github.com/snoopysecurity/dvws-node",
-            "homepage": null,
-            "id": 49496640,
-            "language": "PHP",
-            "license": "Apache-2.0",
-            "last_commit": "2021-12-06T00:15:00Z",
-            "open_issues": 0,
-            "owner": "snoopysecurity",
-            "repo": "dvws",
-            "stars": 461,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Damn Vulnerable Web Sockets",
-          "description": "🌐 🟡 Damn Vulnerable Web Sockets (DVWS) is a vulnerable web application which works on web sockets for client-server communication.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "OWSAP Damn Vulnerable Web Sockets (DVWS) is a vulnerable web application which works on web sockets for client-server communication.",
-            "homepage": "https://owasp.org/www-project-damn-vulnerable-web-sockets/",
-            "id": 78287528,
-            "language": "PHP",
-            "license": "MIT",
-            "last_commit": "2026-07-24T20:36:08Z",
-            "open_issues": 4,
-            "owner": "interference-security",
-            "repo": "DVWS",
-            "stars": 368,
-            "topics": [
-              "mysql",
-              "owasp",
-              "php",
-              "ratchet",
-              "vulnerabilities",
-              "websockets"
-            ]
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Damnvulnerable.me",
-          "description": "🌐 🟡 A deliberately vulnerable modern-day app with lots of DOM-related bugs.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A deliberately vulnerable modern day app with lots of DOM related bugs",
-            "homepage": null,
-            "id": 36838707,
-            "language": "HTML",
-            "license": "MIT",
-            "last_commit": "2019-05-19T07:30:16Z",
-            "open_issues": 6,
-            "owner": "skepticfx",
-            "repo": "damnvulnerable.me",
-            "stars": 34,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Hackademic",
-          "description": "🌐 🟡 Offers realistic scenarios full of known vulnerabilities (especially, of course, the OWASP Top Ten) for those trying to practice their attack skills.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "the main hackademic code repository",
-            "homepage": null,
-            "id": 5924647,
-            "language": "PHP",
-            "license": "GPL-3.0",
-            "last_commit": "2020-10-30T14:00:21Z",
-            "open_issues": 42,
-            "owner": "Hackademic",
-            "repo": "hackademic",
-            "stars": 324,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Hackazon",
-          "description": "🌐 🟡 A modern vulnerable web app.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "A modern vulnerable web app",
-            "homepage": null,
-            "id": 38128140,
-            "language": "HTML",
-            "license": "Apache-2.0",
-            "last_commit": "2021-03-11T20:02:56Z",
-            "open_issues": 15,
-            "owner": "rapid7",
-            "repo": "hackazon",
-            "stars": 1038,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Java Vulnerable Lab",
-          "description": "🌐 🟡 Vulnerable Java based Web Application.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Vulnerable Java based Web Application",
-            "homepage": null,
-            "id": 28911199,
-            "language": "Java",
-            "license": "GPL-2.0",
-            "last_commit": "2026-10-09T21:52:02Z",
-            "open_issues": 15,
-            "owner": "CSPF-Founder",
-            "repo": "JavaVulnerableLab",
-            "stars": 279,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "SentinelTestbed",
-          "description": "🌐 🟡 Vulnerable website. Used to test sentinel features.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Vulnerable web site. Used to test sentinel features.",
-            "homepage": null,
-            "id": 15548525,
-            "language": "PHP",
-            "license": "GPL-3.0",
-            "last_commit": "2016-11-18T13:17:50Z",
-            "open_issues": 0,
-            "owner": "dobin",
-            "repo": "SentinelTestbed",
-            "stars": 11,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "SQLI labs",
-          "description": "🌐 🟢 SQLI labs to test error based, Blind boolean based, Time based.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "SQLI labs to test error based, Blind boolean based, Time based.",
-            "homepage": null,
-            "id": 4380514,
-            "language": "PHP",
-            "license": null,
-            "last_commit": "2023-12-11T17:06:16Z",
-            "open_issues": 33,
-            "owner": "Audi-1",
-            "repo": "sqli-labs",
-            "stars": 5880,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Sqlilabs",
-          "description": "🌐 🟢 Lab set-up for learning SQL Injection Techniques.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Lab set-up for learning SQL Injection Techniques",
-            "homepage": null,
-            "id": 50411120,
-            "language": "JavaScript",
-            "license": null,
-            "last_commit": "2020-12-06T06:59:44Z",
-            "open_issues": 1,
-            "owner": "himadriganguly",
-            "repo": "sqlilabs",
-            "stars": 100,
-            "topics": [
-              "learning-sql-injection",
-              "php",
-              "restore-database",
-              "sql-injection"
-            ]
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Stanford SecuriBench / Securibench Micro",
-          "description": "🌐 🟡 Stanford SecuriBench / Securibench Micro is a series of small test cases designed to excercise different parts of a static security analyzer. Each test case in Securibench Micro comes with an answer, which simplifies the comparison process.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Securibench Micro is a benchmark for static analysis tools for security. ",
-            "homepage": "http://too4words.github.io/securibench-micro",
-            "id": 27399514,
-            "language": "Java",
-            "license": "Apache-2.0",
-            "last_commit": "2018-07-26T14:34:43Z",
-            "open_issues": 5,
-            "owner": "too4words",
-            "repo": "securibench-micro",
-            "stars": 27,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
           "title": "Vulnerable Node",
-          "description": "🌐 🟡 A very vulnerable web site written in NodeJS to explore various vulnerabilities.",
+          "description": "Deliberately vulnerable Node.js shop application used to explore web vulnerabilities.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -404,8 +107,36 @@
         },
         {
           "node_type": "item",
+          "title": "Damn Vulnerable Web Sockets",
+          "description": "Vulnerable web application that exercises web socket communication between client and server.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "OWSAP Damn Vulnerable Web Sockets (DVWS) is a vulnerable web application which works on web sockets for client-server communication.",
+            "homepage": "https://owasp.org/www-project-damn-vulnerable-web-sockets/",
+            "id": 78287528,
+            "language": "PHP",
+            "license": "MIT",
+            "last_commit": "2026-07-24T20:36:08Z",
+            "open_issues": 4,
+            "owner": "interference-security",
+            "repo": "DVWS",
+            "stars": 368,
+            "topics": [
+              "mysql",
+              "owasp",
+              "php",
+              "ratchet",
+              "vulnerabilities",
+              "websockets"
+            ]
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        },
+        {
+          "node_type": "item",
           "title": "WackoPicko",
-          "description": "🌐 🟡 WackoPicko is a vulnerable web application used to test web application vulnerability scanners.",
+          "description": "Vulnerable web application used to test web application vulnerability scanners.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -425,79 +156,8 @@
         },
         {
           "node_type": "item",
-          "title": "XVWA",
-          "description": "🌐 🟡 XVWA is a badly coded web application written in PHP/MySQL that helps security enthusiasts to learn application security.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "XVWA is a badly coded web application written in PHP/MySQL that helps security enthusiasts to learn application security.  ",
-            "homepage": null,
-            "id": 44470991,
-            "language": "PHP",
-            "license": "GPL-3.0",
-            "last_commit": "2020-09-12T17:26:24Z",
-            "open_issues": 6,
-            "owner": "s4n7h0",
-            "repo": "xvwa",
-            "stars": 1761,
-            "topics": [
-              "application-security",
-              "knowledge",
-              "learning-appsec",
-              "mysql",
-              "php",
-              "vulnerability",
-              "xvwa"
-            ]
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "CryptOMG",
-          "description": "🔐 🟡 CryptOMG is a configurable CTF style test bed that highlights common flaws in cryptographic implementations.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "CryptOMG is a configurable CTF style test bed that highlights common flaws in cryptographic implementations.",
-            "homepage": null,
-            "id": 4629924,
-            "language": "PHP",
-            "license": "GPL-3.0",
-            "last_commit": "2015-06-25T17:23:48Z",
-            "open_issues": 0,
-            "owner": "SpiderLabs",
-            "repo": "CryptOMG",
-            "stars": 195,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "AzureGoat",
-          "description": "🔍 🟡 AzureGoat : A Damn Vulnerable Azure Infrastructure.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "AzureGoat : A Damn Vulnerable Azure Infrastructure",
-            "homepage": null,
-            "id": 523055206,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2024-10-30T06:37:46Z",
-            "open_issues": 6,
-            "owner": "ine-labs",
-            "repo": "AzureGoat",
-            "stars": 975,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
           "title": "BodgeIt Store",
-          "description": "🔍 🟢 The BodgeIt Store is a vulnerable web application which is currently aimed at people who are new to pen testing.",
+          "description": "Vulnerable web application that is aimed at people who are new to penetration testing.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -517,29 +177,174 @@
         },
         {
           "node_type": "item",
-          "title": "Damn Vulnerable Router Firmware",
-          "description": "🔍 🔴 The goal of this project is to simulate a real-world environment to help people learn about other CPU architectures outside of the x86_64 space. This project will also help people get into discovering new things about hardware.",
+          "title": "Java Vulnerable Lab",
+          "description": "Vulnerable Java web application for practicing web application security.",
           "children": [],
           "repo_info": {
-            "archived": true,
-            "description": "The Damn Vulnerable Router Firmware Project",
+            "archived": false,
+            "description": "Vulnerable Java based Web Application",
             "homepage": null,
-            "id": 49921504,
-            "language": "HTML",
-            "license": null,
-            "last_commit": "2021-04-07T22:27:40Z",
-            "open_issues": 6,
-            "owner": "praetorian-inc",
-            "repo": "DVRF",
-            "stars": 720,
+            "id": 28911199,
+            "language": "Java",
+            "license": "GPL-2.0",
+            "last_commit": "2026-10-09T21:52:02Z",
+            "open_issues": 15,
+            "owner": "CSPF-Founder",
+            "repo": "JavaVulnerableLab",
+            "stars": 279,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:46.386Z"
         },
         {
           "node_type": "item",
-          "title": "GOAD (Game Of Active Directory)",
-          "description": "🔍 🟡 GOAD is a pentest active directory LAB project. The purpose of this lab is to give pentesters a vulnerable Active directory environment ready to use to practice usual attack techniques.",
+          "title": "Commix Testbed",
+          "description": "Collection of web pages that are vulnerable to command injection flaws.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A collection of web pages, vulnerable to command injection flaws.",
+            "homepage": null,
+            "id": 38447681,
+            "language": "PHP",
+            "license": null,
+            "last_commit": "2026-11-05T07:40:13Z",
+            "open_issues": 0,
+            "owner": "commixproject",
+            "repo": "commix-testbed",
+            "stars": 189,
+            "topics": [
+              "bug-bounty",
+              "commandinjection",
+              "open-source",
+              "pentesting",
+              "testbed",
+              "training"
+            ]
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Damnvulnerable.me",
+          "description": "Deliberately vulnerable modern-day application with a focus on DOM-related bugs.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A deliberately vulnerable modern day app with lots of DOM related bugs",
+            "homepage": null,
+            "id": 36838707,
+            "language": "HTML",
+            "license": "MIT",
+            "last_commit": "2019-05-19T07:30:16Z",
+            "open_issues": 6,
+            "owner": "skepticfx",
+            "repo": "damnvulnerable.me",
+            "stars": 34,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        },
+        {
+          "node_type": "item",
+          "title": "SecuriBench Micro",
+          "description": "Small test cases for exercising the different parts of a static security analyzer.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Securibench Micro is a benchmark for static analysis tools for security. ",
+            "homepage": "http://too4words.github.io/securibench-micro",
+            "id": 27399514,
+            "language": "Java",
+            "license": "Apache-2.0",
+            "last_commit": "2018-07-26T14:34:43Z",
+            "open_issues": 5,
+            "owner": "too4words",
+            "repo": "securibench-micro",
+            "stars": 27,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Damn Vulnerable Stateful Web App",
+          "description": "Simple and short vulnerable PHP application that naive scanners report as perfectly safe.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Short and simple vulnerable PHP web application that naïve scanners found to be perfectly safe",
+            "homepage": null,
+            "id": 47413562,
+            "language": "PHP",
+            "license": null,
+            "last_commit": "2015-12-04T15:54:55Z",
+            "open_issues": 0,
+            "owner": "silentsignal",
+            "repo": "damn-vulnerable-stateful-web-app",
+            "stars": 14,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Sentinel Testbed",
+          "description": "Vulnerable website that is used to test Sentinel features.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Vulnerable web site. Used to test sentinel features.",
+            "homepage": null,
+            "id": 15548525,
+            "language": "PHP",
+            "license": "GPL-3.0",
+            "last_commit": "2016-11-18T13:17:50Z",
+            "open_issues": 0,
+            "owner": "dobin",
+            "repo": "SentinelTestbed",
+            "stars": 11,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        }
+      ],
+      "title": "Web Application Security"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
+          "title": "CryptOMG",
+          "description": "Configurable capture the flag test bed that highlights common flaws in cryptographic implementations.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "CryptOMG is a configurable CTF style test bed that highlights common flaws in cryptographic implementations.",
+            "homepage": null,
+            "id": 4629924,
+            "language": "PHP",
+            "license": "GPL-3.0",
+            "last_commit": "2015-06-25T17:23:48Z",
+            "open_issues": 0,
+            "owner": "SpiderLabs",
+            "repo": "CryptOMG",
+            "stars": 195,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        }
+      ],
+      "title": "Cryptography"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
+          "title": "GOAD",
+          "description": "Vulnerable Active Directory environment for practicing penetration testing techniques.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -552,7 +357,7 @@
             "open_issues": 154,
             "owner": "Orange-Cyberdefense",
             "repo": "GOAD",
-            "stars": 8682,
+            "stars": 8689,
             "topics": [
               "active-directory",
               "ansible",
@@ -563,11 +368,234 @@
             ]
           },
           "first_seen": "2026-08-28T07:07:46.386Z"
+        }
+      ],
+      "title": "Active Directory and Identity Security"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
+          "title": "CloudGoat",
+          "description": "Vulnerable by design AWS deployment tool for practicing cloud penetration testing.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "CloudGoat is Rhino Security Labs' \"Vulnerable by Design\" AWS deployment tool",
+            "homepage": null,
+            "id": 141209050,
+            "language": "Python",
+            "license": "BSD-3-Clause",
+            "last_commit": "2026-11-19T15:16:01Z",
+            "open_issues": 18,
+            "owner": "RhinoSecurityLabs",
+            "repo": "cloudgoat",
+            "stars": 3808,
+            "topics": []
+          },
+          "first_seen": "2026-09-18T01:37:50.433Z"
         },
         {
           "node_type": "item",
+          "title": "AzureGoat",
+          "description": "Deliberately vulnerable Azure infrastructure for practicing cloud penetration testing.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "AzureGoat : A Damn Vulnerable Azure Infrastructure",
+            "homepage": null,
+            "id": 523055206,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2024-10-30T06:37:46Z",
+            "open_issues": 6,
+            "owner": "ine-labs",
+            "repo": "AzureGoat",
+            "stars": 976,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        }
+      ],
+      "title": "Cloud and Infrastructure Security"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
+          "title": "DIVA Android",
+          "description": "Deliberately insecure Android application used for mobile application security testing.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "DIVA Android - Damn Insecure and vulnerable App for Android",
+            "homepage": null,
+            "id": 49703655,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2023-05-19T21:04:24Z",
+            "open_issues": 13,
+            "owner": "payatu",
+            "repo": "diva-android",
+            "stars": 1175,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        },
+        {
+          "node_type": "item",
+          "title": "OWASP iGoat",
+          "description": "Deliberately vulnerable iOS application for practicing mobile application security testing.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "OWASP iGoat - A Learning Tool for iOS App Pentesting and Security by Swaroop Yermalkar",
+            "homepage": "https://igoatapp.com/",
+            "id": 68228492,
+            "language": "C",
+            "license": "GPL-3.0",
+            "last_commit": "2023-01-05T16:13:18Z",
+            "open_issues": 4,
+            "owner": "OWASP",
+            "repo": "igoat",
+            "stars": 461,
+            "topics": []
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Damn Vulnerable Hybrid Mobile App",
+          "description": "Hybrid Android application that intentionally contains vulnerabilities.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Damn Vulnerable Hybrid Mobile App (DVHMA) is an hybrid mobile app (for Android) that intentionally contains vulnerabilities. ",
+            "homepage": null,
+            "id": 35540778,
+            "language": "JavaScript",
+            "license": "Apache-2.0",
+            "last_commit": "2018-08-22T08:55:09Z",
+            "open_issues": 0,
+            "owner": "logicalhacking",
+            "repo": "DVHMA",
+            "stars": 273,
+            "topics": [
+              "android",
+              "cordova",
+              "vulnerability",
+              "vulnerable-application"
+            ]
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        }
+      ],
+      "title": "Mobile Security"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
+          "title": "Metasploitable 3",
+          "description": "Virtual machine built from the ground up with a large number of security vulnerabilities.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Metasploitable3 is a VM that is built from the ground up with a large amount of security vulnerabilities.",
+            "homepage": null,
+            "id": 66874942,
+            "language": "HTML",
+            "license": "NOASSERTION",
+            "last_commit": "2025-02-13T14:49:38Z",
+            "open_issues": 75,
+            "owner": "rapid7",
+            "repo": "metasploitable3",
+            "stars": 5804,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Damn Vulnerable Thick Client App",
+          "description": "Vulnerable thick client application written in C# and .NET.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Damn Vulnerable Thick Client App",
+            "homepage": null,
+            "id": 64048991,
+            "language": "C#",
+            "license": null,
+            "last_commit": "2026-06-21T19:38:57Z",
+            "open_issues": 0,
+            "owner": "secvulture",
+            "repo": "dvta",
+            "stars": 158,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:07:46.386Z"
+        }
+      ],
+      "title": "System and Network Security"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
+          "title": "OWASP MASTG Crackmes",
+          "description": "Reverse engineering and cracking challenges for Android and iOS applications.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.",
+            "homepage": "http://mas.owasp.org/",
+            "id": 69648386,
+            "language": "Python",
+            "license": "CC-BY-SA-4.0",
+            "last_commit": "2026-11-30T11:49:16Z",
+            "open_issues": 261,
+            "owner": "OWASP",
+            "repo": "mastg",
+            "stars": 13386,
+            "topics": [
+              "android",
+              "android-application",
+              "compliancy-checklist",
+              "dynamic-analysis",
+              "hacking",
+              "ios",
+              "ios-app",
+              "mast",
+              "mastg",
+              "mobile-app",
+              "mobile-security",
+              "mstg",
+              "network-analysis",
+              "pentesting",
+              "reverse-engineering",
+              "reverse-enginnering",
+              "runtime-analysis",
+              "static-analysis",
+              "testing-cryptography"
+            ]
+          },
+          "first_seen": "2026-09-18T01:37:50.433Z"
+        }
+      ],
+      "title": "Exploit Development and Reverse Engineering"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
           "title": "HackSys Extreme Vulnerable Driver",
-          "description": "🔍 🔴 HackSys Extreme Vulnerable Driver is intentionally vulnerable Windows driver developed for security enthusiasts to learn and polish their exploitation skills at Kernel level.",
+          "description": "Intentionally vulnerable Windows and Linux drivers for practicing exploitation at kernel level.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -598,222 +626,386 @@
             ]
           },
           "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "OWASP MASTG Crackmes",
-          "description": "🔍 🟡 🆕 NEW — A set of reverse-engineering and cracking challenges for Android and iOS apps, maintained by the OWASP Mobile Application Security (MAS) project to accompany the MASTG.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.",
-            "homepage": "http://mas.owasp.org/",
-            "id": 69648386,
-            "language": "Python",
-            "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-24T10:50:23Z",
-            "open_issues": 261,
-            "owner": "OWASP",
-            "repo": "mastg",
-            "stars": 13380,
-            "topics": [
-              "android",
-              "android-application",
-              "compliancy-checklist",
-              "dynamic-analysis",
-              "hacking",
-              "ios",
-              "ios-app",
-              "mast",
-              "mastg",
-              "mobile-app",
-              "mobile-security",
-              "mstg",
-              "network-analysis",
-              "pentesting",
-              "reverse-engineering",
-              "reverse-enginnering",
-              "runtime-analysis",
-              "static-analysis",
-              "testing-cryptography"
-            ]
-          },
-          "first_seen": "2026-09-18T01:37:50.433Z"
-        },
-        {
-          "node_type": "item",
-          "title": "RPISEC/Malware",
-          "description": "🔍 🔴 Malware Analysis Course materials.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Course materials for Malware Analysis by RPISEC",
-            "homepage": null,
-            "id": 49282041,
-            "language": null,
-            "license": null,
-            "last_commit": "2022-08-26T22:56:18Z",
-            "open_issues": 1,
-            "owner": "RPISEC",
-            "repo": "Malware",
-            "stars": 4589,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Magical Code Injection Rainbow",
-          "description": "🎯 🟡 The Magical Code Injection Rainbow! MCIR is a framework for building configurable vulnerability testbeds. MCIR is also a collection of configurable vulnerability testbeds.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "The Magical Code Injection Rainbow! MCIR is a framework for building configurable vulnerability testbeds. MCIR is also a collection of configurable vulnerability testbeds.",
-            "homepage": null,
-            "id": 11537216,
-            "language": "PHP",
-            "license": "GPL-3.0",
-            "last_commit": "2020-08-07T12:44:10Z",
-            "open_issues": 1,
-            "owner": "SpiderLabs",
-            "repo": "MCIR",
-            "stars": 446,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "CloudGoat (AWS)",
-          "description": "☁️ 🟡 🆕 NEW — A deliberately vulnerable AWS infrastructure by Rhino Security Labs for learning cloud-pentesting techniques; spins up vulnerable scenarios you can attack and tear down.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "CloudGoat is Rhino Security Labs' \"Vulnerable by Design\" AWS deployment tool",
-            "homepage": null,
-            "id": 141209050,
-            "language": "Python",
-            "license": "BSD-3-Clause",
-            "last_commit": "2026-11-19T15:16:01Z",
-            "open_issues": 18,
-            "owner": "RhinoSecurityLabs",
-            "repo": "cloudgoat",
-            "stars": 3806,
-            "topics": []
-          },
-          "first_seen": "2026-09-18T01:37:50.433Z"
-        },
-        {
-          "node_type": "item",
-          "title": "DIVA Android",
-          "description": "📱 🟢 Damn Insecure and vulnerable App for Android.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "DIVA Android - Damn Insecure and vulnerable App for Android",
-            "homepage": null,
-            "id": 49703655,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2023-05-19T21:04:24Z",
-            "open_issues": 13,
-            "owner": "payatu",
-            "repo": "diva-android",
-            "stars": 1175,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "OWASP GoatDroid",
-          "description": "📱 🟢 OWASP GoatDroid is a fully functional and self-contained training environment for educating developers and testers on Android security. GoatDroid requires minimal dependencies and is ideal for both Android beginners as well as more advanced users.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "*This project is no longer maintained* OWASP GoatDroid is a fully functional and self-contained training environment for educating developers and testers on Android security. GoatDroid requires minimal dependencies and is ideal for both Android beginners as well as more advanced users. The project currently includes two applications: FourGoats, a location-based social network, and Herd Financial, a mobile banking application. There are also several feature that greatly simplify usage within a training environment or for absolute beginners who want a good introduction to working with the Android platform. Download the built version here: https://github.com/jackMannino/OWASP-GoatDroid-Project/downloads",
-            "homepage": null,
-            "id": 3612375,
-            "language": "Java",
-            "license": null,
-            "last_commit": "2014-07-29T01:13:15Z",
-            "open_issues": 11,
-            "owner": "nvisium-jack-mannino",
-            "repo": "OWASP-GoatDroid-Project",
-            "stars": 256,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Metasploitable 3",
-          "description": "🖥️ 🟡 Metasploitable3 is a VM that is built from the ground up with a large number of security vulnerabilities.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Metasploitable3 is a VM that is built from the ground up with a large amount of security vulnerabilities.",
-            "homepage": null,
-            "id": 66874942,
-            "language": "HTML",
-            "license": "NOASSERTION",
-            "last_commit": "2025-02-13T14:49:38Z",
-            "open_issues": 75,
-            "owner": "rapid7",
-            "repo": "metasploitable3",
-            "stars": 5804,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
-        },
-        {
-          "node_type": "item",
-          "title": "RPISEC/MBE",
-          "description": "🧰 🔴 Modern Binary Exploitation Course materials.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Course materials for Modern Binary Exploitation by RPISEC",
-            "homepage": null,
-            "id": 37784277,
-            "language": "C",
-            "license": "BSD-2-Clause",
-            "last_commit": "2021-12-09T17:20:50Z",
-            "open_issues": 11,
-            "owner": "RPISEC",
-            "repo": "MBE",
-            "stars": 6112,
-            "topics": [
-              "ctf",
-              "exploitation",
-              "wargame"
-            ]
-          },
-          "first_seen": "2026-08-28T07:07:46.386Z"
         }
       ],
-      "title": "🚀 The Sites"
+      "title": "Hardware and Firmware Security"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
+          "title": "Awesome Hacking",
+          "description": "Hacking tutorials, tools and resources.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A curated list of awesome Hacking tutorials, tools and resources",
+            "homepage": null,
+            "id": 28084589,
+            "language": null,
+            "license": "MIT",
+            "last_commit": "2024-06-02T22:40:13Z",
+            "open_issues": 72,
+            "owner": "carpedm20",
+            "repo": "awesome-hacking",
+            "stars": 17619,
+            "topics": [
+              "awesome",
+              "hacking"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome Security",
+          "description": "Security software, libraries, documents and resources.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.",
+            "homepage": null,
+            "id": 23208012,
+            "language": null,
+            "license": "MIT",
+            "last_commit": "2026-01-11T02:00:26Z",
+            "open_issues": 440,
+            "owner": "sbilly",
+            "repo": "awesome-security",
+            "stars": 15192,
+            "topics": [
+              "awesome-list",
+              "security"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome Malware Analysis",
+          "description": "Malware analysis resources.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Defund the Police.",
+            "homepage": "https://gazafunds.com/",
+            "id": 35313712,
+            "language": null,
+            "license": "NOASSERTION",
+            "last_commit": "2024-06-07T05:09:47Z",
+            "open_issues": 25,
+            "owner": "rshipp",
+            "repo": "awesome-malware-analysis",
+            "stars": 14480,
+            "topics": [
+              "analysis-framework",
+              "automated-analysis",
+              "awesome",
+              "awesome-list",
+              "chinese",
+              "chinese-translation",
+              "domain-analysis",
+              "drop-ice",
+              "dynamic-analysis",
+              "list",
+              "malware-analysis",
+              "malware-collection",
+              "malware-research",
+              "malware-samples",
+              "network-traffic",
+              "static-analysis",
+              "threat-intelligence",
+              "threat-sharing",
+              "threatintel"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome Web Security",
+          "description": "Web security materials and resources.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🐶 A curated list of Web Security materials and resources.",
+            "homepage": "https://awesomelists.top/#/repos/qazbnm456/awesome-web-security",
+            "id": 80358070,
+            "language": "Python",
+            "license": null,
+            "last_commit": "2026-11-02T14:05:42Z",
+            "open_issues": 33,
+            "owner": "qazbnm456",
+            "repo": "awesome-web-security",
+            "stars": 14121,
+            "topics": [
+              "awesome",
+              "awesome-list",
+              "list",
+              "penetration-testing",
+              "security",
+              "web",
+              "websecurity"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome CTF",
+          "description": "Capture the flag frameworks, libraries and resources.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A curated list of CTF frameworks, libraries, resources and softwares",
+            "homepage": "https://apsdehal.in/awesome-ctf/",
+            "id": 31452467,
+            "language": "JavaScript",
+            "license": "CC0-1.0",
+            "last_commit": "2024-07-22T19:59:35Z",
+            "open_issues": 75,
+            "owner": "apsdehal",
+            "repo": "awesome-ctf",
+            "stars": 12040,
+            "topics": [
+              "awesome",
+              "ctf",
+              "penetration",
+              "security"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome Android Security",
+          "description": "Android security resources.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A collection of android security related resources",
+            "homepage": null,
+            "id": 22117770,
+            "language": "Makefile",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-30T08:22:12Z",
+            "open_issues": 1,
+            "owner": "ashishb",
+            "repo": "android-security-awesome",
+            "stars": 9871,
+            "topics": [
+              "android",
+              "awesome",
+              "awesome-list",
+              "list",
+              "security"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome Incident Response",
+          "description": "Tools for incident response.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A curated list of tools for incident response",
+            "homepage": null,
+            "id": 45943554,
+            "language": null,
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-26T11:28:53Z",
+            "open_issues": 124,
+            "owner": "meirwah",
+            "repo": "awesome-incident-response",
+            "stars": 9624,
+            "topics": [
+              "awesome",
+              "awesome-list",
+              "cybersecurity",
+              "dfir",
+              "incident-response",
+              "incident-response-tooling",
+              "list",
+              "security"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome AppSec",
+          "description": "Application security resources.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A curated list of resources for learning about application security",
+            "homepage": "https://paragonie.com/projects",
+            "id": 34877308,
+            "language": "PHP",
+            "license": "MIT",
+            "last_commit": "2026-11-25T07:52:42Z",
+            "open_issues": 54,
+            "owner": "paragonie",
+            "repo": "awesome-appsec",
+            "stars": 7160,
+            "topics": [
+              "application-security",
+              "curated",
+              "owasp",
+              "reading-list",
+              "security",
+              "security-experts"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome Cybersecurity Blue Team",
+          "description": "Resources and tools for cybersecurity blue teams.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": ":computer:🛡️ A curated collection of awesome resources, tools, and other shiny things for cybersecurity blue teams.",
+            "homepage": null,
+            "id": 142053144,
+            "language": null,
+            "license": null,
+            "last_commit": "2024-07-15T08:05:27Z",
+            "open_issues": 95,
+            "owner": "fabacab",
+            "repo": "awesome-cybersecurity-blueteam",
+            "stars": 5691,
+            "topics": [
+              "awesome-list",
+              "blue-team",
+              "computer-security",
+              "cybersecurity",
+              "defensive-security",
+              "infosec",
+              "security"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome Cyber Security University",
+          "description": "Free educational resources that focus on learning by doing.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🎓 Because Education should be free. Contributions welcome! 🕵️ ",
+            "homepage": "https://brootware.github.io/awesome-cyber-security-university/",
+            "id": 476271445,
+            "language": null,
+            "license": "CC0-1.0",
+            "last_commit": "2026-10-04T08:51:36Z",
+            "open_issues": 6,
+            "owner": "brootware",
+            "repo": "awesome-cyber-security-university",
+            "stars": 3904,
+            "topics": [
+              "awesome",
+              "awesome-list",
+              "courses",
+              "curriculum",
+              "cyber-security",
+              "cybersecurity",
+              "education",
+              "educational-project",
+              "free",
+              "hacking",
+              "learning-by-doing"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome Embedded and IoT Security",
+          "description": "Embedded and internet of things security resources.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A curated list of awesome embedded and IoT security resources.",
+            "homepage": null,
+            "id": 198968285,
+            "language": null,
+            "license": "CC0-1.0",
+            "last_commit": "2023-10-17T12:23:20Z",
+            "open_issues": 4,
+            "owner": "fkie-cad",
+            "repo": "awesome-embedded-and-iot-security",
+            "stars": 2545,
+            "topics": [
+              "awesome",
+              "awesome-list",
+              "embedded",
+              "firmware",
+              "iot",
+              "security"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome Hacking Spots",
+          "description": "Physical places to practice hacking.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": ":computer: :coffee: List of Awesome Hacking Locations, organised by Country and City, listing if it features power and wifi",
+            "homepage": null,
+            "id": 49365980,
+            "language": null,
+            "license": "MIT",
+            "last_commit": "2025-08-24T14:05:31Z",
+            "open_issues": 10,
+            "owner": "daviddias",
+            "repo": "awesome-hacking-locations",
+            "stars": 1139,
+            "topics": [
+              "awesome-list",
+              "awesome-lists"
+            ]
+          },
+          "first_seen": "2026-12-01T12:22:56.819Z"
+        }
+      ],
+      "title": "Footnotes"
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:33:04.511Z",
+    "last_updated": "2026-12-01T12:22:56.819Z",
     "original_repository_info": {
       "archived": false,
-      "description": "A curated list of hacking environments where you can train your cyber skills legally and safely",
-      "homepage": "https://www.cyber-consult.org",
+      "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
+      "homepage": "https://www.shenouda.nl",
       "id": 78006975,
       "language": null,
-      "license": "MIT",
-      "last_commit": "2026-09-17T07:49:09Z",
-      "open_issues": 1,
+      "license": "CC0-1.0",
+      "last_commit": "2026-11-30T10:38:22Z",
+      "open_issues": 0,
       "owner": "joe-shenouda",
       "repo": "awesome-cyber-skills",
-      "stars": 4826,
-      "topics": []
+      "stars": 4828,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cybersecurity",
+        "infosec",
+        "pentesting",
+        "security"
+      ]
     },
-    "original_repository_sha": "c0681bf3f0e25490efb5d2f75e503fa9e6427ff8",
+    "original_repository_sha": "ad74a7442afc10f7d0775984352a298d835a658b",
     "enhanced_repository": "enhansome/enhansome-cyber-skills",
     "enhanced_repository_description": null,
-    "title": "🛡️ awesome-cyber-skills with stars"
+    "title": "Awesome Cyber Skills with stars"
   }
 }
