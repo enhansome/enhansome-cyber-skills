@@ -25,11 +25,11 @@
 
 ## Web Application Security
 
-* [Damn Vulnerable Web App](https://github.com/digininja/DVWA) ⭐ 14,114 | 🐛 5 | 🌐 PHP | 📅 2026-11-17 - PHP and MySQL web application for testing tools and learning web security in a controlled environment.
-* [SQLI Labs](https://github.com/Audi-1/sqli-labs) ⭐ 5,881 | 🐛 33 | 🌐 PHP | 📅 2023-12-11 - Labs for testing error-based, boolean-based and time-based SQL injection.
+* [Damn Vulnerable Web App](https://github.com/digininja/DVWA) ⭐ 14,118 | 🐛 5 | 🌐 PHP | 📅 2026-11-17 - PHP and MySQL web application for testing tools and learning web security in a controlled environment.
+* [SQLI Labs](https://github.com/Audi-1/sqli-labs) ⭐ 5,882 | 🐛 33 | 🌐 PHP | 📅 2023-12-11 - Labs for testing error-based, boolean-based and time-based SQL injection.
 * [Damn Small Vulnerable Web](https://github.com/stamparm/DSVW) ⭐ 887 | 🐛 1 | 🌐 Python | 📅 2026-08-19 - Deliberately vulnerable web application written in under 100 lines of code for educational purposes.
-* [Vulnerable Node](https://github.com/cr0hn/vulnerable-node) ⭐ 495 | 🐛 6 | 🌐 JavaScript | 📅 2026-10-06 - Deliberately vulnerable Node.js shop application used to explore web vulnerabilities.
-* [Damn Vulnerable Web Sockets](https://github.com/interference-security/DVWS) ⭐ 368 | 🐛 4 | 🌐 PHP | 📅 2026-07-24 - Vulnerable web application that exercises web socket communication between client and server.
+* [Vulnerable Node](https://github.com/cr0hn/vulnerable-node) ⭐ 496 | 🐛 6 | 🌐 JavaScript | 📅 2026-10-06 - Deliberately vulnerable Node.js shop application used to explore web vulnerabilities.
+* [Damn Vulnerable Web Sockets](https://github.com/interference-security/DVWS) ⭐ 369 | 🐛 4 | 🌐 PHP | 📅 2026-07-24 - Vulnerable web application that exercises web socket communication between client and server.
 * [WackoPicko](https://github.com/adamdoupe/WackoPicko) ⭐ 353 | 🐛 0 | 🌐 PHP | 📅 2024-05-25 - Vulnerable web application used to test web application vulnerability scanners.
 * [BodgeIt Store](https://github.com/psiinon/bodgeit) ⭐ 287 | 🐛 17 | 🌐 Java | 📅 2024-08-13 - Vulnerable web application that is aimed at people who are new to penetration testing.
 * [Java Vulnerable Lab](https://github.com/CSPF-Founder/JavaVulnerableLab) ⭐ 279 | 🐛 15 | 🌐 Java | 📅 2026-10-09 - Vulnerable Java web application for practicing web application security.
@@ -61,7 +61,7 @@
 
 ## Active Directory and Identity Security
 
-* [GOAD](https://github.com/Orange-Cyberdefense/GOAD) ⭐ 8,689 | 🐛 154 | 🌐 PowerShell | 📅 2026-10-23 - Vulnerable Active Directory environment for practicing penetration testing techniques.
+* [GOAD](https://github.com/Orange-Cyberdefense/GOAD) ⭐ 8,697 | 🐛 154 | 🌐 PowerShell | 📅 2026-10-23 - Vulnerable Active Directory environment for practicing penetration testing techniques.
 
 ## Cloud and Infrastructure Security
 
@@ -70,14 +70,14 @@
 
 ## Mobile Security
 
-* [DIVA Android](https://github.com/payatu/diva-android) ⭐ 1,175 | 🐛 13 | 🌐 Java | 📅 2023-05-19 - Deliberately insecure Android application used for mobile application security testing.
+* [DIVA Android](https://github.com/payatu/diva-android) ⭐ 1,176 | 🐛 13 | 🌐 Java | 📅 2023-05-19 - Deliberately insecure Android application used for mobile application security testing.
 * [OWASP iGoat](https://github.com/OWASP/igoat) ⭐ 461 | 🐛 4 | 🌐 C | 📅 2023-01-05 - Deliberately vulnerable iOS application for practicing mobile application security testing.
 * [Damn Vulnerable Hybrid Mobile App](https://github.com/logicalhacking/DVHMA) ⭐ 273 | 🐛 0 | 🌐 JavaScript | 📅 2018-08-22 - Hybrid Android application that intentionally contains vulnerabilities.
 * [ExploitMe Mobile](https://securitycompass.github.io/AndroidLabs/index.html) - Set of labs and an exploitable framework for testing Android applications.
 
 ## System and Network Security
 
-* [Metasploitable 3](https://github.com/rapid7/metasploitable3) ⭐ 5,804 | 🐛 75 | 🌐 HTML | 📅 2025-02-13 - Virtual machine built from the ground up with a large number of security vulnerabilities.
+* [Metasploitable 3](https://github.com/rapid7/metasploitable3) ⭐ 5,809 | 🐛 75 | 🌐 HTML | 📅 2025-02-13 - Virtual machine built from the ground up with a large number of security vulnerabilities.
 * [Damn Vulnerable Thick Client App](https://github.com/secvulture/dvta) ⭐ 158 | 🐛 0 | 🌐 C# | 📅 2026-06-21 - Vulnerable thick client application written in C# and .NET.
 * [Damn Vulnerable Linux](https://www.computersecuritystudent.com/SECURITY_TOOLS/DVL/lesson1/) - Linux distribution deliberately filled with broken, misconfigured, outdated and exploitable software.
 * [Gracefully Vulnerable Virtual Machine](https://www.vulnhub.com/entry/seattle-v03,145/) - Pen testing scenario virtual machine that simulates a simple e-commerce site with a number of known web flaws.
@@ -88,7 +88,7 @@
 
 ## Exploit Development and Reverse Engineering
 
-* [OWASP MASTG Crackmes](https://github.com/OWASP/mastg/tree/master/Crackmes) ⭐ 13,386 | 🐛 261 | 🌐 Python | 📅 2026-11-30 - Reverse engineering and cracking challenges for Android and iOS applications.
+* [OWASP MASTG Crackmes](https://github.com/OWASP/mastg/tree/master/Crackmes) ⭐ 13,388 | 🐛 262 | 🌐 Python | 📅 2026-11-30 - Reverse engineering and cracking challenges for Android and iOS applications.
 * [Crackmes.one](https://crackmes.one/) - Community-driven place to download crackmes and improve reverse engineering skills.
 * [Exploit Exercises](https://exploit-exercises.com/) - Virtual machines and challenges covering privilege escalation, vulnerability analysis, exploit development and reverse engineering.
 * [Reversing.kr](https://reversing.kr) - Challenges that test cracking and reverse engineering skills.
@@ -138,17 +138,17 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) b
 
 ## Footnotes
 
-* [Awesome Hacking](https://github.com/carpedm20/awesome-hacking#readme) ⭐ 17,619 | 🐛 72 | 📅 2024-06-02 - Hacking tutorials, tools and resources.
-* [Awesome Security](https://github.com/sbilly/awesome-security#readme) ⭐ 15,192 | 🐛 440 | 📅 2026-01-11 - Security software, libraries, documents and resources.
-* [Awesome Malware Analysis](https://github.com/rshipp/awesome-malware-analysis#readme) ⭐ 14,480 | 🐛 25 | 📅 2024-06-07 - Malware analysis resources.
-* [Awesome Web Security](https://github.com/qazbnm456/awesome-web-security#readme) ⭐ 14,121 | 🐛 33 | 🌐 Python | 📅 2026-11-02 - Web security materials and resources.
-* [Awesome CTF](https://github.com/apsdehal/awesome-ctf#readme) ⭐ 12,040 | 🐛 75 | 🌐 JavaScript | 📅 2024-07-22 - Capture the flag frameworks, libraries and resources.
-* [Awesome Android Security](https://github.com/ashishb/android-security-awesome#readme) ⭐ 9,871 | 🐛 1 | 🌐 Makefile | 📅 2026-11-30 - Android security resources.
-* [Awesome Incident Response](https://github.com/meirwah/awesome-incident-response#readme) ⭐ 9,624 | 🐛 124 | 📅 2026-11-26 - Tools for incident response.
-* [Awesome AppSec](https://github.com/paragonie/awesome-appsec#readme) ⭐ 7,160 | 🐛 54 | 🌐 PHP | 📅 2026-11-25 - Application security resources.
-* [Awesome Cybersecurity Blue Team](https://github.com/fabacab/awesome-cybersecurity-blueteam#readme) ⭐ 5,691 | 🐛 95 | 📅 2024-07-15 - Resources and tools for cybersecurity blue teams.
-* [Awesome Cyber Security University](https://github.com/brootware/awesome-cyber-security-university#readme) ⭐ 3,904 | 🐛 6 | 📅 2026-10-04 - Free educational resources that focus on learning by doing.
-* [Awesome Embedded and IoT Security](https://github.com/fkie-cad/awesome-embedded-and-iot-security#readme) ⭐ 2,545 | 🐛 4 | 📅 2023-10-17 - Embedded and internet of things security resources.
+* [Awesome Hacking](https://github.com/carpedm20/awesome-hacking#readme) ⭐ 17,628 | 🐛 72 | 📅 2024-06-02 - Hacking tutorials, tools and resources.
+* [Awesome Security](https://github.com/sbilly/awesome-security#readme) ⭐ 15,195 | 🐛 442 | 📅 2026-01-11 - Security software, libraries, documents and resources.
+* [Awesome Malware Analysis](https://github.com/rshipp/awesome-malware-analysis#readme) ⭐ 14,487 | 🐛 25 | 📅 2024-06-07 - Malware analysis resources.
+* [Awesome Web Security](https://github.com/qazbnm456/awesome-web-security#readme) ⭐ 14,123 | 🐛 34 | 🌐 Python | 📅 2026-11-02 - Web security materials and resources.
+* [Awesome CTF](https://github.com/apsdehal/awesome-ctf#readme) ⭐ 12,045 | 🐛 75 | 🌐 JavaScript | 📅 2024-07-22 - Capture the flag frameworks, libraries and resources.
+* [Awesome Android Security](https://github.com/ashishb/android-security-awesome#readme) ⭐ 9,874 | 🐛 1 | 🌐 Makefile | 📅 2026-11-30 - Android security resources.
+* [Awesome Incident Response](https://github.com/meirwah/awesome-incident-response#readme) ⭐ 9,630 | 🐛 129 | 📅 2026-11-26 - Tools for incident response.
+* [Awesome AppSec](https://github.com/paragonie/awesome-appsec#readme) ⭐ 7,162 | 🐛 55 | 🌐 PHP | 📅 2026-11-25 - Application security resources.
+* [Awesome Cybersecurity Blue Team](https://github.com/fabacab/awesome-cybersecurity-blueteam#readme) ⭐ 5,692 | 🐛 95 | 📅 2024-07-15 - Resources and tools for cybersecurity blue teams.
+* [Awesome Cyber Security University](https://github.com/brootware/awesome-cyber-security-university#readme) ⭐ 3,914 | 🐛 6 | 📅 2026-12-02 - Free educational resources that focus on learning by doing.
+* [Awesome Embedded and IoT Security](https://github.com/fkie-cad/awesome-embedded-and-iot-security#readme) ⭐ 2,547 | 🐛 4 | 📅 2023-10-17 - Embedded and internet of things security resources.
 * [Awesome Hacking Spots](https://github.com/daviddias/awesome-hacking-locations#readme) ⭐ 1,139 | 🐛 10 | 📅 2025-08-24 - Physical places to practice hacking.
 * Related lists:
 * [Learning resources](https://github.com/joe-shenouda/awesome-cyber-skills/blob/main/learning-resources.md) - Collects the courses, knowledge bases and reference material that do not provide a hands-on environment.
@@ -158,4 +158,4 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) b
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

@@ -19,7 +19,7 @@
             "open_issues": 5,
             "owner": "digininja",
             "repo": "DVWA",
-            "stars": 14114,
+            "stars": 14118,
             "topics": [
               "dvwa",
               "hacking",
@@ -48,7 +48,7 @@
             "open_issues": 33,
             "owner": "Audi-1",
             "repo": "sqli-labs",
-            "stars": 5881,
+            "stars": 5882,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:46.386Z"
@@ -90,7 +90,7 @@
             "open_issues": 6,
             "owner": "cr0hn",
             "repo": "vulnerable-node",
-            "stars": 495,
+            "stars": 496,
             "topics": [
               "common-vulnerabilities",
               "dvwa",
@@ -121,7 +121,7 @@
             "open_issues": 4,
             "owner": "interference-security",
             "repo": "DVWS",
-            "stars": 368,
+            "stars": 369,
             "topics": [
               "mysql",
               "owasp",
@@ -357,7 +357,7 @@
             "open_issues": 154,
             "owner": "Orange-Cyberdefense",
             "repo": "GOAD",
-            "stars": 8689,
+            "stars": 8697,
             "topics": [
               "active-directory",
               "ansible",
@@ -439,7 +439,7 @@
             "open_issues": 13,
             "owner": "payatu",
             "repo": "diva-android",
-            "stars": 1175,
+            "stars": 1176,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:46.386Z"
@@ -513,7 +513,7 @@
             "open_issues": 75,
             "owner": "rapid7",
             "repo": "metasploitable3",
-            "stars": 5804,
+            "stars": 5809,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:46.386Z"
@@ -558,10 +558,10 @@
             "language": "Python",
             "license": "CC-BY-SA-4.0",
             "last_commit": "2026-11-30T11:49:16Z",
-            "open_issues": 261,
+            "open_issues": 262,
             "owner": "OWASP",
             "repo": "mastg",
-            "stars": 13386,
+            "stars": 13388,
             "topics": [
               "android",
               "android-application",
@@ -649,7 +649,7 @@
             "open_issues": 72,
             "owner": "carpedm20",
             "repo": "awesome-hacking",
-            "stars": 17619,
+            "stars": 17628,
             "topics": [
               "awesome",
               "hacking"
@@ -670,10 +670,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-01-11T02:00:26Z",
-            "open_issues": 440,
+            "open_issues": 442,
             "owner": "sbilly",
             "repo": "awesome-security",
-            "stars": 15192,
+            "stars": 15195,
             "topics": [
               "awesome-list",
               "security"
@@ -697,7 +697,7 @@
             "open_issues": 25,
             "owner": "rshipp",
             "repo": "awesome-malware-analysis",
-            "stars": 14480,
+            "stars": 14487,
             "topics": [
               "analysis-framework",
               "automated-analysis",
@@ -735,10 +735,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-02T14:05:42Z",
-            "open_issues": 33,
+            "open_issues": 34,
             "owner": "qazbnm456",
             "repo": "awesome-web-security",
-            "stars": 14121,
+            "stars": 14123,
             "topics": [
               "awesome",
               "awesome-list",
@@ -767,7 +767,7 @@
             "open_issues": 75,
             "owner": "apsdehal",
             "repo": "awesome-ctf",
-            "stars": 12040,
+            "stars": 12045,
             "topics": [
               "awesome",
               "ctf",
@@ -793,7 +793,7 @@
             "open_issues": 1,
             "owner": "ashishb",
             "repo": "android-security-awesome",
-            "stars": 9871,
+            "stars": 9874,
             "topics": [
               "android",
               "awesome",
@@ -817,10 +817,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T11:28:53Z",
-            "open_issues": 124,
+            "open_issues": 129,
             "owner": "meirwah",
             "repo": "awesome-incident-response",
-            "stars": 9624,
+            "stars": 9630,
             "topics": [
               "awesome",
               "awesome-list",
@@ -847,10 +847,10 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-25T07:52:42Z",
-            "open_issues": 54,
+            "open_issues": 55,
             "owner": "paragonie",
             "repo": "awesome-appsec",
-            "stars": 7160,
+            "stars": 7162,
             "topics": [
               "application-security",
               "curated",
@@ -878,7 +878,7 @@
             "open_issues": 95,
             "owner": "fabacab",
             "repo": "awesome-cybersecurity-blueteam",
-            "stars": 5691,
+            "stars": 5692,
             "topics": [
               "awesome-list",
               "blue-team",
@@ -903,11 +903,11 @@
             "id": 476271445,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-10-04T08:51:36Z",
+            "last_commit": "2026-12-02T12:55:45Z",
             "open_issues": 6,
             "owner": "brootware",
             "repo": "awesome-cyber-security-university",
-            "stars": 3904,
+            "stars": 3914,
             "topics": [
               "awesome",
               "awesome-list",
@@ -940,7 +940,7 @@
             "open_issues": 4,
             "owner": "fkie-cad",
             "repo": "awesome-embedded-and-iot-security",
-            "stars": 2545,
+            "stars": 2547,
             "topics": [
               "awesome",
               "awesome-list",
@@ -981,7 +981,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T12:22:56.819Z",
+    "last_updated": "2026-12-02T18:36:04.565Z",
     "original_repository_info": {
       "archived": false,
       "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
@@ -993,7 +993,7 @@
       "open_issues": 0,
       "owner": "joe-shenouda",
       "repo": "awesome-cyber-skills",
-      "stars": 4828,
+      "stars": 4832,
       "topics": [
         "awesome",
         "awesome-list",
